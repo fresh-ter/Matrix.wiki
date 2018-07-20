@@ -9,9 +9,9 @@
 ```c++
 #include <Matrix.h>
 
-int pinDigits[4] = {2,12,11,8};
-int pinPins[8] = {9,13,4,6,7,10,3,5};
-Matrix m(pinDigits,pinPins);
+int matrix_pinDigits[4] = {8,11,12,2};
+int matrix_pinSegments[8] = {9,13,4,6,7,10,3,5};
+Matrix m(matrix_pinDigits, matrix_pinSegments);
 
 void setup()
 {
@@ -19,7 +19,7 @@ void setup()
 }
 void loop()
 {
-    m.showMatrix(1024,0);
+    m.showIntNumber(1024);
 }
 ```
 
